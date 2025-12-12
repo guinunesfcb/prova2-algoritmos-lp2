@@ -1,0 +1,19 @@
+{
+  "name": "prova2",
+  "version": "1.0.0",
+  "description": "API RESTful para cadastro de endereços em Node.js com SQLite3",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Guilherme Nunes Afonso",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7"
+  }
+}
